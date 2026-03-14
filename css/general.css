@@ -1,0 +1,567 @@
+/* ============================= */
+/* BAHÍA ATLÉTICO - FOOTBALL CSS */
+/* ============================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    color: #000;
+    font-family: 'Oswald', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ================= HEADER TOP ================= */
+
+header2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 30px;
+    background: #000;
+    color: #fff;
+    border-bottom: 6px solid #111;
+    animation: fadeDown 1s ease;
+}
+
+.logo-left-header {
+    height: 55px;
+    transition: transform .3s;
+}
+
+.logo-left-header:hover {
+    transform: scale(1.1) rotate(-3deg);
+}
+
+.text-left {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+.center-text {
+    font-size: 13px;
+    opacity: .85;
+}
+
+/* ================= NAVIGATION ================= */
+
+.nav-navegación-index-general {
+    background: #fff;
+    border-bottom: 4px solid #000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+    padding: 15px 0;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 1px;
+    padding: 6px 10px;
+    position: relative;
+    transition: .2s;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 3px;
+    background: #000;
+    transition: .25s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    transform: translateY(-2px);
+}
+
+/* ================= HERO ================= */
+
+header {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 140px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, #333 1px, transparent 1px);
+    background-size: 30px 30px;
+    opacity: .15;
+    animation: movePattern 60s linear infinite;
+}
+
+header h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 72px;
+    letter-spacing: 6px;
+    margin-bottom: 15px;
+    animation: fadeUp 1.2s ease;
+}
+
+.subtitle-header p {
+    font-size: 20px;
+    margin-bottom: 40px;
+    font-weight: 500;
+    animation: fadeUp 1.6s ease;
+}
+
+header button {
+    padding: 16px 35px;
+    font-family: 'Oswald';
+    font-weight: 700;
+    font-size: 15px;
+    border: 3px solid #fff;
+    background: #fff;
+    color: #000;
+    cursor: pointer;
+    transition: .25s;
+    animation: fadeUp 2s ease;
+}
+
+header button:hover {
+    background: #000;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* ================= HISTORIA ================= */
+
+.nuestrahistoria-sect {
+    padding: 90px 20px;
+    display: flex;
+    justify-content: center;
+    background: #f4f4f4;
+}
+
+.nuestrahistoria {
+    max-width: 950px;
+    text-align: center;
+    animation: fadeUp 1s ease;
+}
+
+.nuestrahistoria h2 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 40px;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+    border-bottom: 5px solid #000;
+    display: inline-block;
+    padding-bottom: 6px;
+}
+
+.nuestrahistoria-sparrafo-etiqueta {
+    font-weight: 400;
+    line-height: 2;
+    font-size: 18px;
+    color: #111;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #000;
+    color: #fff;
+    padding: 50px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+footer h4 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 4px 0;
+    opacity: .9;
+}
+
+.contacta {
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.contacta-p {
+    font-size: 14px;
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes movePattern {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    100% {
+        transform: translate(400px, 400px);
+    }
+}
+
+/* ================= HOVER EFFECTS ================= */
+
+.nuestrahistoria:hover {
+    transform: scale(1.01);
+    transition: .3s;
+}
+
+footer h4:hover {
+    letter-spacing: 6px;
+    transition: .3s;
+}
+
+/* ================= BUTTON ANIMATION ================= */
+
+button {
+    position: relative;
+    overflow: hidden;
+}
+
+button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .15);
+    transition: .4s;
+}
+
+button:hover::before {
+    left: 100%;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px) {
+
+    header h1 {
+        font-size: 56px;
+    }
+
+    .subtitle-header p {
+        font-size: 18px;
+    }
+
+}
+
+@media(max-width:768px) {
+
+    header2 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    header {
+        padding: 100px 20px;
+    }
+
+    header h1 {
+        font-size: 44px;
+    }
+
+    .nuestrahistoria h2 {
+        font-size: 32px;
+    }
+
+}
+
+@media(max-width:500px) {
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    .subtitle-header p {
+        font-size: 16px;
+    }
+
+}
+
+/* ================= EXTRA FOOTBALL STYLE ================= */
+
+header::after {
+    content: '⚽';
+    position: absolute;
+    font-size: 220px;
+    opacity: .04;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+nav {
+    position: relative;
+    z-index: 2;
+}
+
+header {
+    z-index: 1;
+}
+
+.nuestrahistoria-sect {
+    position: relative;
+}
+
+.nuestrahistoria-sect::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(transparent 95%, rgba(0, 0, 0, .03) 95%);
+    background-size: 100% 40px;
+}
+
+footer::before {
+    content: '';
+    display: block;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+    margin-bottom: 20px;
+}
+
+nav a:active {
+    transform: scale(.95);
+}
+
+button:active {
+    transform: scale(.95);
+}
+
+header button {
+    border-radius: 4px;
+}
+
+nav ul li {
+    transition: .2s;
+}
+
+nav ul li:hover {
+    transform: translateY(-2px);
+}
+
+footer {
+    animation: fadeUp 1.2s ease;
+}
+
+.nuestrahistoria-parrafo {
+    animation: fadeUp 1.4s ease;
+}
+
+.subtitle-header {
+    animation: fadeUp 1.3s ease;
+}
+
+header h1 {
+    text-shadow: 0 4px 10px rgba(0, 0, 0, .4);
+}
+
+nav a:hover {
+    color: #000;
+}
+
+.nuestrahistoria {
+    padding: 10px;
+}
+
+footer p:hover {
+    opacity: 1;
+    transition: .2s;
+}
+
+.logo-left-header {
+    cursor: pointer;
+}
+
+.logo-left-header:active {
+    transform: scale(.9);
+}
+
+header button {
+    letter-spacing: 1px;
+}
+
+footer h4 {
+    text-shadow: 0 2px 8px rgba(255, 255, 255, .15);
+}
+
+.nuestrahistoria h2 {
+    text-shadow: 0 3px 6px rgba(0, 0, 0, .15);
+}
+
+nav a {
+    font-family: 'Oswald', sans-serif;
+}
+
+.center-text {
+    font-family: 'Oswald';
+}
+
+.text-left {
+    text-shadow: 0 2px 5px rgba(0, 0, 0, .5);
+}
+
+footer p {
+    font-family: 'Oswald';
+}
+
+.nuestrahistoria-sparrafo-etiqueta {
+    font-family: 'Oswald';
+}
+
+button {
+    font-family: 'Oswald';
+}
+
+body {
+    scroll-behavior: smooth;
+}
+button:hover{
+    cursor: crosshair;
+}
+.button-hover-1{
+    cursor: all-scroll;
+}
+.hola-texto{
+    color: black;
+    text-decoration: dotted;
+}
+.logo {
+    width: 300px;
+    size: 50px;
+}
+/* ================= FORMULARIO FORMSPREE ================= */
+
+.formulario-formspree {
+    display: flex;
+    justify-content: center;
+    padding: 80px 20px;
+    background: #f4f4f4;
+}
+
+.formulario-formspree form {
+    width: 100%;
+    max-width: 600px;
+    background: #fff;
+    padding: 40px;
+    border: 4px solid #000;
+    animation: fadeUp 1s ease;
+}
+
+.formulario-formspree label {
+    display: block;
+    font-weight: 700;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.formulario-formspree input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #000;
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.formulario-formspree input:focus {
+    outline: none;
+    border: 2px solid #333;
+    transform: scale(1.02);
+}
+
+.formulario-formspree p {
+    font-size: 13px;
+    margin-top: 20px;
+    line-height: 1.6;
+    color: #111;
+}
+
+.formulario-formspree button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    background: #000;
+    color: #fff;
+    border: 3px solid #000;
+    font-family: 'Oswald';
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 1px;
+    transition: .25s;
+}
+
+.formulario-formspree button:hover {
+    background: #fff;
+    color: #000;
+    transform: scale(1.04);
+}
